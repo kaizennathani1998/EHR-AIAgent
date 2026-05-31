@@ -1,0 +1,32 @@
+{
+  "label": "Daniel Brooks - Metastatic CRC (KRAS/BRAF/MSI)",
+  "diagnosis": "Metastatic colorectal cancer",
+  "patient": {
+    "resourceType": "Patient",
+    "id": "patient-crc-002",
+    "identifier": [{"type": {"coding": [{"code": "MR"}]}, "value": "SYNTH-CRC-002"}],
+    "name": [{"family": "Brooks", "given": ["Daniel"]}],
+    "gender": "male",
+    "birthDate": "1972-09-21"
+  },
+  "conditions": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "verificationStatus": {"coding": [{"display": "Confirmed"}]}, "code": {"text": "Metastatic colorectal adenocarcinoma"}, "onsetDateTime": "2024-07-03"}},
+    {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "code": {"text": "Liver metastases"}, "onsetDateTime": "2024-07-03"}}
+  ]},
+  "observations": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "CEA"}, "effectiveDateTime": "2026-02-11", "valueQuantity": {"value": 148, "unit": "ng/mL"}, "referenceRange": [{"high": {"value": 5, "unit": "ng/mL"}}], "interpretation": [{"coding": [{"display": "High"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Alkaline phosphatase"}, "effectiveDateTime": "2026-02-11", "valueQuantity": {"value": 186, "unit": "U/L"}, "referenceRange": [{"low": {"value": 44}, "high": {"value": 147, "unit": "U/L"}}], "interpretation": [{"coding": [{"display": "High"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Hemoglobin"}, "effectiveDateTime": "2026-02-11", "valueQuantity": {"value": 10.2, "unit": "g/dL"}, "referenceRange": [{"low": {"value": 13.5}, "high": {"value": 17.5, "unit": "g/dL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "KRAS mutation"}, "effectiveDateTime": "2024-07-12", "valueCodeableConcept": {"text": "G12D detected"}, "interpretation": [{"coding": [{"display": "Positive"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "BRAF V600E mutation"}, "effectiveDateTime": "2024-07-12", "valueCodeableConcept": {"text": "Not detected"}, "interpretation": [{"coding": [{"display": "Negative"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Microsatellite instability"}, "effectiveDateTime": "2024-07-12", "valueCodeableConcept": {"text": "MSI stable"}, "interpretation": [{"coding": [{"display": "Stable"}]}]}}
+  ]},
+  "medications": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "FOLFOX"}, "dosageInstruction": [{"route": {"text": "intravenous"}, "timing": {"code": {"text": "q14 days"}}, "doseAndRate": [{"doseQuantity": {"value": 1, "unit": "standard regimen"}}]}]}},
+    {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Bevacizumab"}, "dosageInstruction": [{"route": {"text": "intravenous"}, "timing": {"code": {"text": "q14 days"}}, "doseAndRate": [{"doseQuantity": {"value": 5, "unit": "mg/kg"}}]}]}},
+    {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Ondansetron"}, "dosageInstruction": [{"route": {"text": "oral"}, "timing": {"code": {"text": "as needed"}}, "doseAndRate": [{"doseQuantity": {"value": 8, "unit": "mg"}}]}]}}
+  ]},
+  "allergies": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "AllergyIntolerance", "code": {"text": "Sulfonamide antibiotics"}, "reaction": [{"manifestation": [{"text": "rash"}], "severity": "mild"}]}}]},
+  "diagnostic_reports": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "DiagnosticReport", "status": "final", "code": {"text": "CT chest abdomen pelvis"}, "effectiveDateTime": "2026-02-11", "conclusion": "Multiple hepatic metastases and small pulmonary nodules, decreased from baseline, compatible with partial response to FOLFOX plus bevacizumab."}}]},
+  "clinical_note": {"resourceType": "DocumentReference", "status": "current", "type": {"text": "GI oncology follow-up note"}, "content": [{"attachment": {"contentType": "text/plain", "title": "Synthetic GI oncology note", "data": "Daniel Brooks has metastatic colorectal adenocarcinoma with liver and lung involvement. He is receiving FOLFOX plus bevacizumab with partial radiographic response. CEA remains elevated at 148. Molecular profile shows KRAS G12D detected, BRAF V600E not detected, and MSI stable. Anti-EGFR therapy is not favored due to KRAS mutation. ECOG performance status is 0. No active infection is documented. He reports sulfonamide rash. Missing details include complete prior line dates, germline testing, and full staging documentation."}}]}
+}

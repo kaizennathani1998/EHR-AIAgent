@@ -1,0 +1,31 @@
+{
+  "label": "Robert Singh - MDS/AML-like (TP53)",
+  "diagnosis": "MDS/AML overlap",
+  "patient": {
+    "resourceType": "Patient",
+    "id": "patient-mdsaml-003",
+    "identifier": [{"type": {"coding": [{"code": "MR"}]}, "value": "SYNTH-MDSAML-003"}],
+    "name": [{"family": "Singh", "given": ["Robert"]}],
+    "gender": "male",
+    "birthDate": "1949-02-05"
+  },
+  "conditions": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "verificationStatus": {"coding": [{"display": "Confirmed"}]}, "code": {"text": "MDS/AML overlap with TP53 mutation"}, "onsetDateTime": "2025-09-09"}},
+    {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "code": {"text": "Transfusion-dependent anemia"}, "onsetDateTime": "2025-10-01"}}
+  ]},
+  "observations": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Hemoglobin"}, "effectiveDateTime": "2026-03-05", "valueQuantity": {"value": 7.9, "unit": "g/dL"}, "referenceRange": [{"low": {"value": 13.5}, "high": {"value": 17.5, "unit": "g/dL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Platelets"}, "effectiveDateTime": "2026-03-05", "valueQuantity": {"value": 28, "unit": "10*3/uL"}, "referenceRange": [{"low": {"value": 150}, "high": {"value": 450, "unit": "10*3/uL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Absolute neutrophil count"}, "effectiveDateTime": "2026-03-05", "valueQuantity": {"value": 0.6, "unit": "10*3/uL"}, "referenceRange": [{"low": {"value": 1.8}, "high": {"value": 7.8, "unit": "10*3/uL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "TP53 mutation"}, "effectiveDateTime": "2025-09-09", "valueCodeableConcept": {"text": "R248Q detected"}, "interpretation": [{"coding": [{"display": "Positive"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "FLT3-ITD mutation"}, "effectiveDateTime": "2025-09-09", "valueCodeableConcept": {"text": "Not detected"}, "interpretation": [{"coding": [{"display": "Negative"}]}]}},
+    {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "NPM1 mutation"}, "effectiveDateTime": "2025-09-09", "valueCodeableConcept": {"text": "Not detected"}, "interpretation": [{"coding": [{"display": "Negative"}]}]}}
+  ]},
+  "medications": {"resourceType": "Bundle", "type": "searchset", "entry": [
+    {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Decitabine"}, "dosageInstruction": [{"route": {"text": "intravenous"}, "timing": {"code": {"text": "days 1-5 of 28-day cycle"}}, "doseAndRate": [{"doseQuantity": {"value": 20, "unit": "mg/m2"}}]}]}},
+    {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Posaconazole"}, "dosageInstruction": [{"route": {"text": "oral"}, "timing": {"code": {"text": "daily prophylaxis"}}, "doseAndRate": [{"doseQuantity": {"value": 300, "unit": "mg"}}]}]}}
+  ]},
+  "allergies": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "AllergyIntolerance", "code": {"text": "No known drug allergies"}, "reaction": []}}]},
+  "diagnostic_reports": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "DiagnosticReport", "status": "final", "code": {"text": "Bone marrow biopsy and myeloid NGS panel"}, "effectiveDateTime": "2025-09-09", "conclusion": "MDS/AML overlap with 18% blasts, multilineage dysplasia, complex karyotype, and TP53 R248Q mutation. FLT3-ITD and NPM1 not detected."}}]},
+  "clinical_note": {"resourceType": "DocumentReference", "status": "current", "type": {"text": "Hematology follow-up note"}, "content": [{"attachment": {"contentType": "text/plain", "title": "Synthetic hematology note", "data": "Robert Singh has high-risk MDS/AML overlap with 18% marrow blasts, complex karyotype, and TP53 R248Q mutation. He is receiving decitabine. He remains transfusion dependent with hemoglobin 7.9, platelets 28, and ANC 0.6. FLT3-ITD and NPM1 are not detected. ECOG performance status is 2. No active infection is documented. No known drug allergies are recorded. Trial screen: TP53-mutated myeloid neoplasm protocols may be relevant, but ECOG status, comorbidity index, donor availability, and transfusion history require manual review."}}]}
+}

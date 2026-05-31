@@ -1,0 +1,47 @@
+{
+  "label": "Maya Carter - AML (FLT3-ITD/NPM1)",
+  "diagnosis": "Acute myeloid leukemia",
+  "patient": {
+    "resourceType": "Patient",
+    "id": "patient-aml-001",
+    "identifier": [{"type": {"coding": [{"code": "MR"}]}, "value": "SYNTH-AML-001"}],
+    "name": [{"family": "Carter", "given": ["Maya"]}],
+    "gender": "female",
+    "birthDate": "1968-04-12"
+  },
+  "conditions": {
+    "resourceType": "Bundle",
+    "type": "searchset",
+    "entry": [
+      {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "verificationStatus": {"coding": [{"display": "Confirmed"}]}, "code": {"text": "Acute myeloid leukemia"}, "onsetDateTime": "2025-11-18"}},
+      {"resource": {"resourceType": "Condition", "clinicalStatus": {"coding": [{"code": "active"}]}, "code": {"text": "Chemotherapy-associated neutropenia"}, "onsetDateTime": "2025-12-02"}}
+    ]
+  },
+  "observations": {
+    "resourceType": "Bundle",
+    "type": "searchset",
+    "entry": [
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "WBC"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 1.2, "unit": "10*3/uL"}, "referenceRange": [{"low": {"value": 4.0}, "high": {"value": 11.0, "unit": "10*3/uL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Hemoglobin"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 8.4, "unit": "g/dL"}, "referenceRange": [{"low": {"value": 12.0}, "high": {"value": 16.0, "unit": "g/dL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Platelets"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 42, "unit": "10*3/uL"}, "referenceRange": [{"low": {"value": 150}, "high": {"value": 450, "unit": "10*3/uL"}}], "interpretation": [{"coding": [{"display": "Low"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Absolute neutrophil count"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 0.3, "unit": "10*3/uL"}, "referenceRange": [{"low": {"value": 1.8}, "high": {"value": 7.8, "unit": "10*3/uL"}}], "interpretation": [{"coding": [{"display": "Critical low"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "Creatinine"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 0.9, "unit": "mg/dL"}, "referenceRange": [{"low": {"value": 0.6}, "high": {"value": 1.2, "unit": "mg/dL"}}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "ALT"}, "effectiveDateTime": "2026-01-08", "valueQuantity": {"value": 58, "unit": "U/L"}, "referenceRange": [{"low": {"value": 7}, "high": {"value": 45, "unit": "U/L"}}], "interpretation": [{"coding": [{"display": "High"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "FLT3-ITD mutation"}, "effectiveDateTime": "2025-11-20", "valueCodeableConcept": {"text": "Detected"}, "interpretation": [{"coding": [{"display": "Positive"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "NPM1 mutation"}, "effectiveDateTime": "2025-11-20", "valueCodeableConcept": {"text": "Detected"}, "interpretation": [{"coding": [{"display": "Positive"}]}]}},
+      {"resource": {"resourceType": "Observation", "status": "final", "code": {"text": "TP53 mutation"}, "effectiveDateTime": "2025-11-20", "valueCodeableConcept": {"text": "Not detected"}, "interpretation": [{"coding": [{"display": "Negative"}]}]}}
+    ]
+  },
+  "medications": {
+    "resourceType": "Bundle",
+    "type": "searchset",
+    "entry": [
+      {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Azacitidine"}, "dosageInstruction": [{"route": {"text": "subcutaneous"}, "timing": {"code": {"text": "days 1-7 of 28-day cycle"}}, "doseAndRate": [{"doseQuantity": {"value": 75, "unit": "mg/m2"}}]}]}},
+      {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Venetoclax"}, "dosageInstruction": [{"route": {"text": "oral"}, "timing": {"code": {"text": "daily"}}, "doseAndRate": [{"doseQuantity": {"value": 100, "unit": "mg"}}]}]}},
+      {"resource": {"resourceType": "MedicationRequest", "status": "active", "medicationCodeableConcept": {"text": "Levofloxacin"}, "dosageInstruction": [{"route": {"text": "oral"}, "timing": {"code": {"text": "daily prophylaxis"}}, "doseAndRate": [{"doseQuantity": {"value": 500, "unit": "mg"}}]}]}}
+    ]
+  },
+  "allergies": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "AllergyIntolerance", "code": {"text": "Penicillin"}, "reaction": [{"manifestation": [{"text": "urticaria"}], "severity": "moderate"}]}}]},
+  "diagnostic_reports": {"resourceType": "Bundle", "type": "searchset", "entry": [{"resource": {"resourceType": "DiagnosticReport", "status": "final", "code": {"text": "Bone marrow biopsy with molecular panel"}, "effectiveDateTime": "2025-11-20", "conclusion": "Hypercellular marrow with acute myeloid leukemia, 62% blasts. NGS detects FLT3-ITD and NPM1 mutations. TP53 mutation not detected. Conventional cytogenetics pending."}}]},
+  "clinical_note": {"resourceType": "DocumentReference", "status": "current", "type": {"text": "Oncology follow-up note"}, "content": [{"attachment": {"contentType": "text/plain", "title": "Synthetic oncology follow-up note", "data": "Maya Carter is a 57-year-old woman with newly diagnosed acute myeloid leukemia. Bone marrow biopsy showed 62% blasts. Molecular testing detected FLT3-ITD and NPM1; TP53 was not detected. She is receiving azacitidine plus venetoclax with antimicrobial prophylaxis. CBC shows pancytopenia with ANC 0.3, hemoglobin 8.4, and platelets 42. Creatinine is normal. ALT is mildly elevated. ECOG performance status is 1. No active infection is documented. She reports penicillin allergy with hives. Trial screen: FLT3-directed study may be relevant; cytogenetics, transplant eligibility, and prior therapy documentation are missing."}}]}
+}

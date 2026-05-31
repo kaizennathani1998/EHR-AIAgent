@@ -1,0 +1,784 @@
+{
+  "status": "success",
+  "patient_id": "patient-aml-001",
+  "source_mode": "local",
+  "resources_used": [
+    "Patient",
+    "Condition",
+    "Observation",
+    "MedicationRequest",
+    "AllergyIntolerance",
+    "DiagnosticReport",
+    "DocumentReference",
+    "Binary"
+  ],
+  "raw_fhir": {
+    "patient": {
+      "resourceType": "Patient",
+      "id": "patient-aml-001",
+      "identifier": [
+        {
+          "type": {
+            "coding": [
+              {
+                "code": "MR"
+              }
+            ]
+          },
+          "value": "SYNTH-AML-001"
+        }
+      ],
+      "name": [
+        {
+          "family": "Carter",
+          "given": [
+            "Maya"
+          ]
+        }
+      ],
+      "gender": "female",
+      "birthDate": "1968-04-12"
+    },
+    "conditions": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "entry": [
+        {
+          "resource": {
+            "resourceType": "Condition",
+            "clinicalStatus": {
+              "coding": [
+                {
+                  "code": "active"
+                }
+              ]
+            },
+            "verificationStatus": {
+              "coding": [
+                {
+                  "display": "Confirmed"
+                }
+              ]
+            },
+            "code": {
+              "text": "Acute myeloid leukemia"
+            },
+            "onsetDateTime": "2025-11-18"
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Condition",
+            "clinicalStatus": {
+              "coding": [
+                {
+                  "code": "active"
+                }
+              ]
+            },
+            "code": {
+              "text": "Chemotherapy-associated neutropenia"
+            },
+            "onsetDateTime": "2025-12-02"
+          }
+        }
+      ]
+    },
+    "observations": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "entry": [
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "WBC"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 1.2,
+              "unit": "10*3/uL"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 4.0
+                },
+                "high": {
+                  "value": 11.0,
+                  "unit": "10*3/uL"
+                }
+              }
+            ],
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Low"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "Hemoglobin"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 8.4,
+              "unit": "g/dL"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 12.0
+                },
+                "high": {
+                  "value": 16.0,
+                  "unit": "g/dL"
+                }
+              }
+            ],
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Low"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "Platelets"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 42,
+              "unit": "10*3/uL"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 150
+                },
+                "high": {
+                  "value": 450,
+                  "unit": "10*3/uL"
+                }
+              }
+            ],
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Low"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "Absolute neutrophil count"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 0.3,
+              "unit": "10*3/uL"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 1.8
+                },
+                "high": {
+                  "value": 7.8,
+                  "unit": "10*3/uL"
+                }
+              }
+            ],
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Critical low"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "Creatinine"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 0.9,
+              "unit": "mg/dL"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 0.6
+                },
+                "high": {
+                  "value": 1.2,
+                  "unit": "mg/dL"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "ALT"
+            },
+            "effectiveDateTime": "2026-01-08",
+            "valueQuantity": {
+              "value": 58,
+              "unit": "U/L"
+            },
+            "referenceRange": [
+              {
+                "low": {
+                  "value": 7
+                },
+                "high": {
+                  "value": 45,
+                  "unit": "U/L"
+                }
+              }
+            ],
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "High"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "FLT3-ITD mutation"
+            },
+            "effectiveDateTime": "2025-11-20",
+            "valueCodeableConcept": {
+              "text": "Detected"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Positive"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "NPM1 mutation"
+            },
+            "effectiveDateTime": "2025-11-20",
+            "valueCodeableConcept": {
+              "text": "Detected"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Positive"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "Observation",
+            "status": "final",
+            "code": {
+              "text": "TP53 mutation"
+            },
+            "effectiveDateTime": "2025-11-20",
+            "valueCodeableConcept": {
+              "text": "Not detected"
+            },
+            "interpretation": [
+              {
+                "coding": [
+                  {
+                    "display": "Negative"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "medications": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "entry": [
+        {
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "status": "active",
+            "medicationCodeableConcept": {
+              "text": "Azacitidine"
+            },
+            "dosageInstruction": [
+              {
+                "route": {
+                  "text": "subcutaneous"
+                },
+                "timing": {
+                  "code": {
+                    "text": "days 1-7 of 28-day cycle"
+                  }
+                },
+                "doseAndRate": [
+                  {
+                    "doseQuantity": {
+                      "value": 75,
+                      "unit": "mg/m2"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "status": "active",
+            "medicationCodeableConcept": {
+              "text": "Venetoclax"
+            },
+            "dosageInstruction": [
+              {
+                "route": {
+                  "text": "oral"
+                },
+                "timing": {
+                  "code": {
+                    "text": "daily"
+                  }
+                },
+                "doseAndRate": [
+                  {
+                    "doseQuantity": {
+                      "value": 100,
+                      "unit": "mg"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "resource": {
+            "resourceType": "MedicationRequest",
+            "status": "active",
+            "medicationCodeableConcept": {
+              "text": "Levofloxacin"
+            },
+            "dosageInstruction": [
+              {
+                "route": {
+                  "text": "oral"
+                },
+                "timing": {
+                  "code": {
+                    "text": "daily prophylaxis"
+                  }
+                },
+                "doseAndRate": [
+                  {
+                    "doseQuantity": {
+                      "value": 500,
+                      "unit": "mg"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "allergies": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "entry": [
+        {
+          "resource": {
+            "resourceType": "AllergyIntolerance",
+            "code": {
+              "text": "Penicillin"
+            },
+            "reaction": [
+              {
+                "manifestation": [
+                  {
+                    "text": "urticaria"
+                  }
+                ],
+                "severity": "moderate"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "diagnostic_reports": {
+      "resourceType": "Bundle",
+      "type": "searchset",
+      "entry": [
+        {
+          "resource": {
+            "resourceType": "DiagnosticReport",
+            "status": "final",
+            "code": {
+              "text": "Bone marrow biopsy with molecular panel"
+            },
+            "effectiveDateTime": "2025-11-20",
+            "conclusion": "Hypercellular marrow with acute myeloid leukemia, 62% blasts. NGS detects FLT3-ITD and NPM1 mutations. TP53 mutation not detected. Conventional cytogenetics pending."
+          }
+        }
+      ]
+    },
+    "clinical_note": {
+      "resourceType": "DocumentReference",
+      "status": "current",
+      "type": {
+        "text": "Oncology follow-up note"
+      },
+      "content": [
+        {
+          "attachment": {
+            "contentType": "text/plain",
+            "title": "Synthetic oncology follow-up note",
+            "data": "Maya Carter is a 57-year-old woman with newly diagnosed acute myeloid leukemia. Bone marrow biopsy showed 62% blasts. Molecular testing detected FLT3-ITD and NPM1; TP53 was not detected. She is receiving azacitidine plus venetoclax with antimicrobial prophylaxis. CBC shows pancytopenia with ANC 0.3, hemoglobin 8.4, and platelets 42. Creatinine is normal. ALT is mildly elevated. ECOG performance status is 1. No active infection is documented. She reports penicillin allergy with hives. Trial screen: FLT3-directed study may be relevant; cytogenetics, transplant eligibility, and prior therapy documentation are missing."
+          }
+        }
+      ]
+    }
+  },
+  "parsed_data": {
+    "patient_demographics": {
+      "name": "Maya Carter",
+      "age": 58,
+      "birth_date": "1968-04-12",
+      "sex": "female",
+      "mrn": "SYNTH-AML-001"
+    },
+    "diagnoses": [
+      {
+        "condition": "Acute myeloid leukemia",
+        "status": "active",
+        "onset_date": "2025-11-18",
+        "evidence": "Confirmed"
+      },
+      {
+        "condition": "Chemotherapy-associated neutropenia",
+        "status": "active",
+        "onset_date": "2025-12-02",
+        "evidence": null
+      }
+    ],
+    "medications": [
+      {
+        "name": "Azacitidine",
+        "dose": "75 mg/m2",
+        "route": "subcutaneous",
+        "frequency": "days 1-7 of 28-day cycle",
+        "status": "active"
+      },
+      {
+        "name": "Venetoclax",
+        "dose": "100 mg",
+        "route": "oral",
+        "frequency": "daily",
+        "status": "active"
+      },
+      {
+        "name": "Levofloxacin",
+        "dose": "500 mg",
+        "route": "oral",
+        "frequency": "daily prophylaxis",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "urticaria",
+        "severity": "moderate"
+      }
+    ],
+    "observations": [
+      {
+        "test": "WBC",
+        "value": "1.2 10*3/uL",
+        "date": "2026-01-08",
+        "reference_range": "4.0-11.0 10*3/uL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Hemoglobin",
+        "value": "8.4 g/dL",
+        "date": "2026-01-08",
+        "reference_range": "12.0-16.0 g/dL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Platelets",
+        "value": "42 10*3/uL",
+        "date": "2026-01-08",
+        "reference_range": "150-450 10*3/uL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Absolute neutrophil count",
+        "value": "0.3 10*3/uL",
+        "date": "2026-01-08",
+        "reference_range": "1.8-7.8 10*3/uL",
+        "interpretation": "Critical low"
+      },
+      {
+        "test": "Creatinine",
+        "value": "0.9 mg/dL",
+        "date": "2026-01-08",
+        "reference_range": "0.6-1.2 mg/dL",
+        "interpretation": null
+      },
+      {
+        "test": "ALT",
+        "value": "58 U/L",
+        "date": "2026-01-08",
+        "reference_range": "7-45 U/L",
+        "interpretation": "High"
+      },
+      {
+        "test": "FLT3-ITD mutation",
+        "value": "Detected",
+        "date": "2025-11-20",
+        "reference_range": null,
+        "interpretation": "Positive"
+      },
+      {
+        "test": "NPM1 mutation",
+        "value": "Detected",
+        "date": "2025-11-20",
+        "reference_range": null,
+        "interpretation": "Positive"
+      },
+      {
+        "test": "TP53 mutation",
+        "value": "Not detected",
+        "date": "2025-11-20",
+        "reference_range": null,
+        "interpretation": "Negative"
+      }
+    ],
+    "diagnostic_reports": [
+      {
+        "name": "Bone marrow biopsy with molecular panel",
+        "date": "2025-11-20",
+        "conclusion": "Hypercellular marrow with acute myeloid leukemia, 62% blasts. NGS detects FLT3-ITD and NPM1 mutations. TP53 mutation not detected. Conventional cytogenetics pending."
+      }
+    ],
+    "clinical_note": "Maya Carter is a 57-year-old woman with newly diagnosed acute myeloid leukemia. Bone marrow biopsy showed 62% blasts. Molecular testing detected FLT3-ITD and NPM1; TP53 was not detected. She is receiving azacitidine plus venetoclax with antimicrobial prophylaxis. CBC shows pancytopenia with ANC 0.3, hemoglobin 8.4, and platelets 42. Creatinine is normal. ALT is mildly elevated. ECOG performance status is 1. No active infection is documented. She reports penicillin allergy with hives. Trial screen: FLT3-directed study may be relevant; cytogenetics, transplant eligibility, and prior therapy documentation are missing."
+  },
+  "normalized_text": "Synthetic demo only. Not for clinical use.\n\nPatient: Maya Carter; DOB: 1968-04-12; Age: 58; Sex: female; MRN: SYNTH-AML-001\n\nConditions:\n- Acute myeloid leukemia; status=active; onset=2025-11-18; evidence=Confirmed\n- Chemotherapy-associated neutropenia; status=active; onset=2025-12-02; evidence=None\n\nObservations:\n- WBC: 1.2 10*3/uL; date=2026-01-08; reference=4.0-11.0 10*3/uL; interpretation=Low\n- Hemoglobin: 8.4 g/dL; date=2026-01-08; reference=12.0-16.0 g/dL; interpretation=Low\n- Platelets: 42 10*3/uL; date=2026-01-08; reference=150-450 10*3/uL; interpretation=Low\n- Absolute neutrophil count: 0.3 10*3/uL; date=2026-01-08; reference=1.8-7.8 10*3/uL; interpretation=Critical low\n- Creatinine: 0.9 mg/dL; date=2026-01-08; reference=0.6-1.2 mg/dL; interpretation=None\n- ALT: 58 U/L; date=2026-01-08; reference=7-45 U/L; interpretation=High\n- FLT3-ITD mutation: Detected; date=2025-11-20; reference=None; interpretation=Positive\n- NPM1 mutation: Detected; date=2025-11-20; reference=None; interpretation=Positive\n- TP53 mutation: Not detected; date=2025-11-20; reference=None; interpretation=Negative\n\nMedications:\n- Azacitidine; dose=75 mg/m2; route=subcutaneous; frequency=days 1-7 of 28-day cycle; status=active\n- Venetoclax; dose=100 mg; route=oral; frequency=daily; status=active\n- Levofloxacin; dose=500 mg; route=oral; frequency=daily prophylaxis; status=active\n\nAllergies:\n- Penicillin; reaction=urticaria; severity=moderate\n\nDiagnostic Reports:\n- Bone marrow biopsy with molecular panel; date=2025-11-20; conclusion=Hypercellular marrow with acute myeloid leukemia, 62% blasts. NGS detects FLT3-ITD and NPM1 mutations. TP53 mutation not detected. Conventional cytogenetics pending.\n\nClinical Note:\nMaya Carter is a 57-year-old woman with newly diagnosed acute myeloid leukemia. Bone marrow biopsy showed 62% blasts. Molecular testing detected FLT3-ITD and NPM1; TP53 was not detected. She is receiving azacitidine plus venetoclax with antimicrobial prophylaxis. CBC shows pancytopenia with ANC 0.3, hemoglobin 8.4, and platelets 42. Creatinine is normal. ALT is mildly elevated. ECOG performance status is 1. No active infection is documented. She reports penicillin allergy with hives. Trial screen: FLT3-directed study may be relevant; cytogenetics, transplant eligibility, and prior therapy documentation are missing.",
+  "extraction": {
+    "patient_demographics": {
+      "name": "Maya Carter",
+      "age": 58,
+      "birth_date": "1968-04-12",
+      "sex": "female",
+      "mrn": "SYNTH-AML-001"
+    },
+    "active_diagnoses": [
+      {
+        "condition": "Acute myeloid leukemia",
+        "status": "active",
+        "onset_date": "2025-11-18",
+        "evidence": "Confirmed"
+      },
+      {
+        "condition": "Chemotherapy-associated neutropenia",
+        "status": "active",
+        "onset_date": "2025-12-02",
+        "evidence": "None"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Azacitidine",
+        "dose": "75 mg/m2",
+        "route": "subcutaneous",
+        "frequency": "days 1-7 of 28-day cycle",
+        "status": "active"
+      },
+      {
+        "name": "Venetoclax",
+        "dose": "100 mg",
+        "route": "oral",
+        "frequency": "daily",
+        "status": "active"
+      },
+      {
+        "name": "Levofloxacin",
+        "dose": "500 mg",
+        "route": "oral",
+        "frequency": "daily prophylaxis",
+        "status": "active"
+      }
+    ],
+    "allergies": [
+      {
+        "substance": "Penicillin",
+        "reaction": "urticaria",
+        "severity": "moderate"
+      }
+    ],
+    "abnormal_labs": [
+      {
+        "test": "WBC",
+        "value": "1.2 10*3/uL",
+        "reference_range": "4.0-11.0 10*3/uL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Hemoglobin",
+        "value": "8.4 g/dL",
+        "reference_range": "12.0-16.0 g/dL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Platelets",
+        "value": "42 10*3/uL",
+        "reference_range": "150-450 10*3/uL",
+        "interpretation": "Low"
+      },
+      {
+        "test": "Absolute neutrophil count",
+        "value": "0.3 10*3/uL",
+        "reference_range": "1.8-7.8 10*3/uL",
+        "interpretation": "Critical low"
+      },
+      {
+        "test": "Creatinine",
+        "value": "0.9 mg/dL",
+        "reference_range": "0.6-1.2 mg/dL",
+        "interpretation": "None"
+      },
+      {
+        "test": "ALT",
+        "value": "58 U/L",
+        "reference_range": "7-45 U/L",
+        "interpretation": "High"
+      }
+    ],
+    "diagnostic_reports": [
+      {
+        "name": "Bone marrow biopsy with molecular panel",
+        "date": "2025-11-20",
+        "conclusion": "Hypercellular marrow with acute myeloid leukemia, 62% blasts. NGS detects FLT3-ITD and NPM1 mutations. TP53 mutation not detected. Conventional cytogenetics pending."
+      }
+    ],
+    "oncology_relevant_findings": [
+      {
+        "finding": "FLT3-ITD mutation",
+        "significance": "Positive"
+      },
+      {
+        "finding": "NPM1 mutation",
+        "significance": "Positive"
+      },
+      {
+        "finding": "TP53 mutation",
+        "significance": "Negative"
+      }
+    ],
+    "biomarker_molecular_findings": [
+      {
+        "biomarker": "FLT3-ITD mutation",
+        "result": "Detected",
+        "method": null,
+        "significance": "Positive"
+      },
+      {
+        "biomarker": "NPM1 mutation",
+        "result": "Detected",
+        "method": null,
+        "significance": "Positive"
+      },
+      {
+        "biomarker": "TP53 mutation",
+        "result": "Not detected",
+        "method": null,
+        "significance": "Negative"
+      }
+    ],
+    "clinical_trial_eligibility_flags": {
+      "has_confirmed_cancer_diagnosis": true,
+      "has_actionable_biomarker": true,
+      "has_adequate_performance_status": true,
+      "has_active_infection": false,
+      "needs_manual_review": true,
+      "rationale": [
+        "FLT3-directed study may be relevant",
+        "cytogenetics",
+        "transplant eligibility",
+        "prior therapy documentation are missing"
+      ]
+    },
+    "missing_information": [
+      "Cytogenetics results",
+      "Transplant eligibility documentation",
+      "Prior therapy documentation"
+    ]
+  },
+  "clinician_summary": "**Oncology Summary for Maya Carter**\n\n**Patient Demographics:**\n- Name: Maya Carter\n- Age: 58\n- Sex: Female\n- MRN: SYNTH-AML-001\n\n**Active Diagnoses:**\n1. **Acute Myeloid Leukemia (AML)**\n   - Status: Active\n   - Onset Date: November 18, 2025\n   - Evidence: Confirmed\n2. **Chemotherapy-Associated Neutropenia**\n   - Status: Active\n   - Onset Date: December 2, 2025\n   - Evidence: None\n\n**Clinical Findings:**\n- Bone marrow biopsy (November 20, 2025): Hypercellular marrow with 62% blasts; FLT3-ITD and NPM1 mutations detected; TP53 mutation not detected. Cytogenetics results pending.\n- CBC (January 8, 2026):\n  - WBC: 1.2 10^3/uL (Low)\n  - Hemoglobin: 8.4 g/dL (Low)\n  - Platelets: 42 10^3/uL (Low)\n  - Absolute Neutrophil Count: 0.3 10^3/uL (Critical Low)\n  - Creatinine: 0.9 mg/dL (Normal)\n  - ALT: 58 U/L (High)\n\n**Medications:**\n- Azacitidine: 75 mg/m\u00b2, subcutaneous, days 1-7 of 28-day cycle (Active)\n- Venetoclax: 100 mg, oral, daily (Active)\n- Levofloxacin: 500 mg, oral, daily prophylaxis (Active)\n\n**Allergies:**\n- Penicillin: Urticaria (Moderate severity)\n\n**Clinical Trial Eligibility:**\n- Confirmed cancer diagnosis: Yes\n- Actionable biomarker: Yes (FLT3-ITD and NPM1 mutations)\n- Adequate performance status: Yes (ECOG 1)\n- Active infection: No\n- Manual review needed for:\n  - Cytogenetics results\n  - Transplant eligibility\n  - Prior therapy documentation\n\n**Missing Information:**\n- Cytogenetics results\n- Transplant eligibility documentation\n- Prior therapy documentation\n\n**Notes:**\n- Patient is currently receiving treatment for AML and is under close monitoring for complications related to chemotherapy, particularly neutropenia. Further evaluation for clinical trial participation may be warranted based on actionable biomarkers.",
+  "used_mock_extraction": false
+}
