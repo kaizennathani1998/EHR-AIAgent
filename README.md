@@ -80,7 +80,7 @@ If `OPENAI_API_KEY` is empty, the app still runs in mock/rule-based fallback mod
 ## Run Backend
 
 ```bash
-cd /Users/kaizennathani/Bash/EHR-AIAgent
+cd EHR-AIAgent
 source .venv/bin/activate
 uvicorn backend.main:app --reload --port 8000
 ```
@@ -100,7 +100,7 @@ GET  /audit-log
 In another terminal:
 
 ```bash
-cd /Users/kaizennathani/Bash/EHR-AIAgent
+cd EHR-AIAgent
 source .venv/bin/activate
 streamlit run frontend/app.py
 ```
@@ -197,23 +197,6 @@ backend/main.py
 backend/epic_client.py
 ```
 
-## Screenshots
-
-Suggested demo screenshots to add after a presentation run:
-
-- Executive Dashboard: product hero, workflow ribbon, recruiter-friendly metrics, and selected patient profile.
-- Patient Overview: clinician dashboard with demographics, diagnoses, medications, biomarkers, abnormal labs, allergies, clinical risks, and AI-generated summary.
-- AI Clinical Summary: professional abstraction report with disease assessment, molecular findings, medication review, trial flags, missing information, and follow-up questions.
-- How the AI Works: explainability page showing raw FHIR JSON, parsed data, normalized clinical text, AI extraction, and final structured output.
-- Healthcare Copilot: patient-specific Q&A with source citations from the extracted record.
-- Future Integrations: Epic SMART-on-FHIR, Cerner, FHIR R4 APIs, Bulk FHIR, and clinical note integration architecture.
-
-## Resume Bullet Examples
-
-- Built a FastAPI and Streamlit clinical AI demo that transforms synthetic FHIR R4 oncology records into structured clinical intelligence using OpenAI structured outputs and Pydantic validation.
-- Designed a HIPAA-aware architecture for synthetic demo data with local FHIR bundles, no hardcoded secrets, no real PHI storage, and mock fallback mode when API credentials are absent.
-- Implemented a transparent data transformation pipeline showing raw FHIR JSON, parsed patient data, normalized clinical text, structured AI extraction, and clinician-facing summaries.
-- Added patient-specific AI chat constrained to selected-record context, plus extensible Epic/FHIR bearer-token testing and SMART-on-FHIR OAuth placeholders.
 
 ## Disclaimer
 
