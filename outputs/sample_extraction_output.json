@@ -729,34 +729,34 @@
     "oncology_relevant_findings": [
       {
         "finding": "FLT3-ITD mutation",
-        "significance": "Positive"
+        "significance": "Detected"
       },
       {
         "finding": "NPM1 mutation",
-        "significance": "Positive"
+        "significance": "Detected"
       },
       {
         "finding": "TP53 mutation",
-        "significance": "Negative"
+        "significance": "Not detected"
       }
     ],
     "biomarker_molecular_findings": [
       {
         "biomarker": "FLT3-ITD mutation",
         "result": "Detected",
-        "method": null,
+        "method": "NGS",
         "significance": "Positive"
       },
       {
         "biomarker": "NPM1 mutation",
         "result": "Detected",
-        "method": null,
+        "method": "NGS",
         "significance": "Positive"
       },
       {
         "biomarker": "TP53 mutation",
         "result": "Not detected",
-        "method": null,
+        "method": "NGS",
         "significance": "Negative"
       }
     ],
@@ -770,7 +770,7 @@
         "FLT3-directed study may be relevant",
         "cytogenetics",
         "transplant eligibility",
-        "prior therapy documentation are missing"
+        "prior therapy documentation"
       ]
     },
     "missing_information": [
@@ -779,6 +779,6 @@
       "Prior therapy documentation"
     ]
   },
-  "clinician_summary": "**Oncology Summary for Maya Carter**\n\n**Patient Demographics:**\n- Name: Maya Carter\n- Age: 58\n- Sex: Female\n- MRN: SYNTH-AML-001\n\n**Active Diagnoses:**\n1. **Acute Myeloid Leukemia (AML)**\n   - Status: Active\n   - Onset Date: November 18, 2025\n   - Evidence: Confirmed\n2. **Chemotherapy-Associated Neutropenia**\n   - Status: Active\n   - Onset Date: December 2, 2025\n   - Evidence: None\n\n**Clinical Findings:**\n- Bone marrow biopsy (November 20, 2025): Hypercellular marrow with 62% blasts; FLT3-ITD and NPM1 mutations detected; TP53 mutation not detected. Cytogenetics results pending.\n- CBC (January 8, 2026):\n  - WBC: 1.2 10^3/uL (Low)\n  - Hemoglobin: 8.4 g/dL (Low)\n  - Platelets: 42 10^3/uL (Low)\n  - Absolute Neutrophil Count: 0.3 10^3/uL (Critical Low)\n  - Creatinine: 0.9 mg/dL (Normal)\n  - ALT: 58 U/L (High)\n\n**Medications:**\n- Azacitidine: 75 mg/m\u00b2, subcutaneous, days 1-7 of 28-day cycle (Active)\n- Venetoclax: 100 mg, oral, daily (Active)\n- Levofloxacin: 500 mg, oral, daily prophylaxis (Active)\n\n**Allergies:**\n- Penicillin: Urticaria (Moderate severity)\n\n**Clinical Trial Eligibility:**\n- Confirmed cancer diagnosis: Yes\n- Actionable biomarker: Yes (FLT3-ITD and NPM1 mutations)\n- Adequate performance status: Yes (ECOG 1)\n- Active infection: No\n- Manual review needed for:\n  - Cytogenetics results\n  - Transplant eligibility\n  - Prior therapy documentation\n\n**Missing Information:**\n- Cytogenetics results\n- Transplant eligibility documentation\n- Prior therapy documentation\n\n**Notes:**\n- Patient is currently receiving treatment for AML and is under close monitoring for complications related to chemotherapy, particularly neutropenia. Further evaluation for clinical trial participation may be warranted based on actionable biomarkers.",
+  "clinician_summary": "**Oncology Summary for Maya Carter**\n\n**Patient Demographics:**\n- Name: Maya Carter\n- Age: 58\n- Sex: Female\n- MRN: SYNTH-AML-001\n\n**Active Diagnoses:**\n1. **Acute Myeloid Leukemia (AML)**\n   - Status: Active\n   - Onset Date: November 18, 2025\n   - Evidence: Confirmed\n2. **Chemotherapy-Associated Neutropenia**\n   - Status: Active\n   - Onset Date: December 2, 2025\n   - Evidence: None\n\n**Laboratory Findings (as of January 8, 2026):**\n- WBC: 1.2 10^3/uL (Low)\n- Hemoglobin: 8.4 g/dL (Low)\n- Platelets: 42 10^3/uL (Low)\n- Absolute Neutrophil Count: 0.3 10^3/uL (Critical Low)\n- Creatinine: 0.9 mg/dL (Normal)\n- ALT: 58 U/L (High)\n\n**Molecular and Genetic Findings:**\n- **FLT3-ITD Mutation:** Detected (Positive)\n- **NPM1 Mutation:** Detected (Positive)\n- **TP53 Mutation:** Not Detected (Negative)\n\n**Medications:**\n1. **Azacitidine**\n   - Dose: 75 mg/m\u00b2\n   - Route: Subcutaneous\n   - Frequency: Days 1-7 of 28-day cycle\n   - Status: Active\n2. **Venetoclax**\n   - Dose: 100 mg\n   - Route: Oral\n   - Frequency: Daily\n   - Status: Active\n3. **Levofloxacin**\n   - Dose: 500 mg\n   - Route: Oral\n   - Frequency: Daily prophylaxis\n   - Status: Active\n\n**Allergies:**\n- Penicillin: Urticaria (Moderate severity)\n\n**Diagnostic Reports:**\n- **Bone Marrow Biopsy (November 20, 2025):** Hypercellular marrow with 62% blasts. NGS detects FLT3-ITD and NPM1 mutations; TP53 mutation not detected. Conventional cytogenetics results pending.\n\n**Clinical Notes:**\n- ECOG Performance Status: 1\n- No active infection documented.\n- Reports penicillin allergy with hives.\n\n**Clinical Trial Eligibility:**\n- Confirmed cancer diagnosis: Yes\n- Actionable biomarker: Yes\n- Adequate performance status: Yes\n- Active infection: No\n- Manual review needed for:\n  - Cytogenetics results\n  - Transplant eligibility\n  - Prior therapy documentation\n\n**Missing Information:**\n- Cytogenetics results\n- Transplant eligibility documentation\n- Prior therapy documentation\n\n**Summary:**\nMaya Carter is a 58-year-old female with newly diagnosed acute myeloid leukemia, currently undergoing treatment with azacitidine and venetoclax. She presents with significant cytopenias and has actionable mutations (FLT3-ITD and NPM1) that may qualify her for clinical trials. Further information regarding cytogenetics and transplant eligibility is required for comprehensive management.",
   "used_mock_extraction": false
 }
